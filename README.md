@@ -1,4 +1,31 @@
 # Getting Started with Create React App
+# Movie Search App
+
+A modern and responsive web application that lets users search for movies, view details, and explore trending content using a movie database API (TMDb/OMDb).  
+Perfect for showcasing **API integration, React development, and full-stack deployment**.
+
+## 📝 About
+The **Movie Search App** provides an easy way to find movies, view ratings, posters, and explore trending films.  
+It fetches **real-time data** from APIs like **TMDb** or **OMDb** and displays results in a clean, responsive UI.
+
+---
+
+## ✨ Features
+- 🔍 **Search Movies** – Search by title with instant results  
+- 🎞️ **Movie Details** – Ratings, release date, cast, and plot overview  
+- ⭐ **Trending Section** – Explore popular and top-rated movies  
+- 📸 **Movie Posters** – High-quality posters and backdrops  
+- 📱 **Responsive UI** – Works seamlessly on desktop & mobile  
+- ⚡ **Real-Time Data** – API-powered fast search results  
+
+---
+
+## 🛠️ Tech Stack
+- **Frontend:** React.js  
+- **Backend (optional):** Node.js + Express.js  
+- **API:** TMDb API / OMDb API  
+- **Styling:** Tailwind CSS / Bootstrap / Custom CSS  
+- **Deployment:** Vercel / Netlify / GitHub Pages  
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
@@ -29,42 +56,6 @@ Your app is ready to be deployed!
 
 See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
+### `npm run project`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
